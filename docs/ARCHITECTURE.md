@@ -26,6 +26,10 @@ There are 96 channel inserts and 16 auxiliary inserts, 112 general-purpose slots
 
 The master output retains the dedicated mastering suite goal. Its processor selection, order, metering, use of CLAP effects and delivery phase remain open.
 
+## Mixer-centric studio interface
+
+The mixer is the sole permanent studio interface. There is no separate sequencer/arrangement window or mandatory graphical timeline. Musical data may be stored internally as timestamped events at 96 PPQ for MIDI; the UI does not require an arrangement grid. Global transport and channel record-arm controls handle recording; channel controls open instrument and effect editors, recorded MIDI event lists, audio editing and expanded EQ editing in floating windows. Closing editors returns to the mixer. Quantization and related edits are accessible through channel-specific commands. The floating editor policy applies to the studio's own editors; CLAP editor integration details must be specified. Exact layouts, audio editing semantics, recording modes and shortcuts remain open. This supersedes earlier proposed permanent sequencer/arrangement views.
+
 ## GUI visual direction
 
 Use modern, scalable, resolution-independent vector graphics where practical, not a photorealistic vintage bitmap skin. Each mixer channel has an LED-style segmented level meter, with stereo channels displaying paired meters. Apply consistent metering graphics to track channels, auxiliary returns and master. Favor clean typography, restrained color, legible controls and high-DPI scaling. Proposed meter details include green/amber/red bands, dB scale, peak hold and clip reset; measurement modes, ballistics, exact palette, geometry and final artwork remain subject to formal GUI approval. Conceptual mockups are not frozen designs.

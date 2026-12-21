@@ -29,6 +29,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-018 | Preferred track strip construction, top to bottom: channel ID/name, compact EQ response, four insert slots, four aux sends arranged in a compact group, pan, mute/solo/record, then a left-hand level fader beside a right-hand stereo LED meter and level readout. Maintainer likes the concept; preserve left/right relationship. This is a layout direction, not final dimensioned GUI approval. |
 
+| D-019 | Mixer is the sole permanent studio interface with global transport and channel-centric recording/editing. No separate arrangement/sequencer window or mandatory graphical timeline. Floating event-list, audio, instrument, effect and expanded EQ editors invoked from channel strips. Internal timestamped event storage remains compatible with 96 PPQ; exact editing semantics remain open. Supersedes earlier proposed separate sequencer view. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
@@ -37,7 +39,7 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 - Complete oscillator parameters, waveform set, sample modes and mapping, wavetable format, operator feedback timing and aliasing/quality strategy; detailed filter models, response modes, saturation and routing controls.
 - Envelope shape/stages/curves; whether LFOs can be individually per-voice or global; rate, retrigger and modulation semantics; MIDI source list, MPE and parameter registry.
 - Drum sampler instrument design, mapping, voice limits, routing and whether delivered as its own CLAP plugin; delivery phase.
-- Audio recording/editing, arrangement timeline semantics, exact event-list fields and editing operations, recording modes, quantization, swing and groove. All must respect the explicit sequencing exclusions.
+- Audio recording/editing, timestamped recording and time-range editing semantics, exact event-list fields and editing operations, recording modes, quantization, swing and groove. All must respect the explicit sequencing exclusions.
 - CLAP hosting: discovery, plugin compatibility, editor policy, state and event routing, latency, failure recovery and qualification. Mixer fader/pan/tap ordering, effect parameter control scope, parallel effects routing, native effect and mastering delivery phases, mastering processors and metering.
 - AI protocol, command schema, permission granularity, provider adapters, and project interchange.
 - Formal test plan, performance budgets, accessibility, GUI artifact format and acceptance procedure.
