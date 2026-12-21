@@ -1,0 +1,21 @@
+# SimpleMultitrack
+
+An original, open-source, self-contained music production studio currently in the design phase.
+
+SimpleMultitrack combines a flexible four-oscillator synthesizer, drum sampling, audio recording, a traditional linear MIDI sequencer and a 24-track mixing environment. Its sequencing philosophy is inspired by the keyboard-first workflows of early computer sequencers, not by reproducing a specific application.
+
+Core musical operation is offline. Optional, provider-independent AI collaboration is part of the planned architecture.
+
+## Project status
+
+Design only. No application implementation or approved GUI exists yet. Specifications and original GUI designs must be formally approved before implementation begins.
+
+## Architecture and governance
+
+- [Architecture baseline](docs/ARCHITECTURE.md)
+- [Design decisions and open questions](docs/DESIGN_DECISIONS.md)
+- [Development rules](AGENTS.md)
+
+## License
+
+See [LICENSE](LICENSE) for the existing GNU General Public License version 3 text. The project is intended to be GPL-licensed; the precise version-only versus later-version grant must be confirmed before source distribution.
