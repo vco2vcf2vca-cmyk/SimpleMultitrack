@@ -27,6 +27,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-017 | Each track mixer channel includes pan, mute, solo, record and four-band EQ, in addition to existing fader, meter, insert and send requirements. Exact record behavior, EQ topology and layout remain open. |
 
+| D-018 | Preferred track strip construction, top to bottom: channel ID/name, compact EQ response, four insert slots, four aux sends arranged in a compact group, pan, mute/solo/record, then a left-hand level fader beside a right-hand stereo LED meter and level readout. Maintainer likes the concept; preserve left/right relationship. This is a layout direction, not final dimensioned GUI approval. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
