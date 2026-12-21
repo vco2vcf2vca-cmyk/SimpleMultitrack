@@ -31,6 +31,10 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-019 | Mixer is the sole permanent studio interface with global transport and channel-centric recording/editing. No separate arrangement/sequencer window or mandatory graphical timeline. Floating event-list, audio, instrument, effect and expanded EQ editors invoked from channel strips. Internal timestamped event storage remains compatible with 96 PPQ; exact editing semantics remain open. Supersedes earlier proposed separate sequencer view. |
 
+| D-020 | Floating resizable transport display switchable between bar/beat/tick and elapsed time; optional always-on-top and persistent placement/mode, direct position navigation. |
+| D-021 | Global tempo and time signature maps edited in floating event lists, including immediate/gradual tempo transitions and changing meters. Exact timing/anchoring semantics remain open. |
+| D-022 | User-editable named, color-coded song structure map; floating counter reflects the active section with background color and optional name. Sections are navigable/selectable markers, not patterns. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
