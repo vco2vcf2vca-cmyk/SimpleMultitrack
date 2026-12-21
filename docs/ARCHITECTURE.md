@@ -5,32 +5,24 @@ Status: owner-approved architectural direction; detailed specifications and GUI 
 ## Studio
 
 - An original self-contained music production environment, intended for Free Pascal/Lazarus with Windows and Linux targets.
-- 24 tracks, individually assigned as an audio track (including recording), synthesizer instance, or drum sampler.
-- Linear recording and sequencing, 96 ticks per quarter note for MIDI, event-list editing. No piano roll, patterns or tracker.
+- 24 tracks, individually assigned as an audio track (including recording) or a MIDI-driven CLAP instrument track. Synthesizers and drum samplers can be hosted CLAP instruments. A dedicated drum sampler remains planned, with its implementation and delivery phase open.
+- Linear recording and sequencing, 96 ticks per quarter note for MIDI, event-list editing and MIDI quantization. No piano roll, patterns or tracker.
 - Audio recording/editing and scheduling should retain sample accuracy. External MIDI clock uses 24 clocks per quarter note; four internal ticks per clock.
 - Keyboard-first workflow inspired by older DOS/Amiga sequencers; original visual design.
 
-## Synthesizer
+## CLAP host and instruments
 
-Each instance has at most 16 voices. Each voice contains:
-- Four peer hybrid oscillators/operators; built-in single-cycle waveforms, imported waveforms, wavetables and PCM/sample playback. Wavetable position is a first-class modulated parameter; stepped scanning and interpolated morphing.
-- Freely routable audio/operator connections, including phase modulation, true frequency modulation as a distinct mode, AM, ring modulation and feedback. Carriers, modulators or both; ratio/fixed tuning and independently controlled amplitudes support FM-style patches. Sample attacks, digital waveform layering and vector-style dynamic mixing are architectural use cases.
-- Two independent multimodel filters, each with the full model library: Roland-style OTA, Moog-style transistor ladder, Oberheim-style SEM, Korg MS-style, EDP Wasp-style, ARP-style ladder, Sequential-style, diode ladder, formant, digital state-variable, comb and all-pass. These are circuit-inspired/model families, not promises of exact hardware reproduction. Serial, parallel, split and bypass routing. Exact parameters and topology remain for detailed specification.
-- Two independent amplifiers, followed by stereo voice summing.
-- Up to eight freely assignable envelopes and eight freely assignable LFOs. No permanently dedicated generator functions. Unused resources should incur negligible overhead.
-- A general-purpose 64-slot modulation matrix per patch, with bipolar depth, enable/disable, polarity/response shaping, optional secondary depth source, multiple assignments per source/destination, modulation of generators, and explicitly defined circular-dependency behavior. Stored base parameters are not overwritten by modulation. MIDI performance controllers are modulation sources. Audio-rate oscillator routing and control modulation are distinct processing concerns.
+CLAP instrument and effect hosting is central to the DAW, not a late optional extension. The host must support third-party CLAP instruments on instrument tracks and CLAP effects in the mixer. Plugin discovery, audio/note event routing, parameter automation, state persistence, latency handling, editor integration, compatibility and failure handling require detailed specifications. No additional plugin standard is committed.
 
-Voice allocation: 1–16 configurable voices, polyphonic, monophonic, legato and unison; low/high/last note priority, portamento, predictable stealing, sustain, detune and stereo spread. Unison consumes the same 16-voice pool, not additional voices.
-
-The synthesizer outputs dry stereo audio. There are no synth-patch effect slots.
+The originally proposed hybrid synthesizer is a deferred, separately specified CLAP instrument, not a built-in DAW dependency. Its design is retained in [SYNTH_PLUGIN_CONCEPT.md](SYNTH_PLUGIN_CONCEPT.md). Its 16-voice limit applies only to that instrument, not to third-party CLAP instruments or the host.
 
 ## Mixer and effects
 
 24 track channels, four stereo auxiliary return buses, one stereo master bus (29 mixer channels total). Each track channel has four freely selectable insert slots and independent sends to all four auxiliaries (96 sends). Each auxiliary has four freely selectable effect slots, independently adjustable return level/pan, mute/solo and metering; sends selectable pre/post fader.
 
-There are 96 channel inserts and 16 auxiliary inserts, 112 general-purpose slots total. Any compatible effect in any slot; duplicate types, reorderable serial chain, individual bypass and wet/dry, effect parameter modulation/automation as specified, appropriate tempo synchronization, tail preservation and inactive-slot efficiency. Shared effect library: stereo/ping-pong/tape-style delay; hall/room/plate/ambience/gated reverb; chorus/ensemble/flanger/phaser; tremolo/autopan/rotary; overdrive/saturation/waveshaping/bitcrusher; compression/limiting; parametric EQ; pitch shifting/stereo detune. Parallel insert routing is not yet decided.
+There are 96 channel inserts and 16 auxiliary inserts, 112 general-purpose slots total. Any compatible effect in any slot; duplicate types, reorderable serial chain, individual bypass and wet/dry, effect parameter modulation/automation as specified, appropriate tempo synchronization, tail preservation and inactive-slot efficiency. CLAP effects are the initial hosting priority. The previously proposed native effect library remains a later development candidate, not a prerequisite for the initial DAW: stereo/ping-pong/tape-style delay; hall/room/plate/ambience/gated reverb; chorus/ensemble/flanger/phaser; tremolo/autopan/rotary; overdrive/saturation/waveshaping/bitcrusher; compression/limiting; parametric EQ; pitch shifting/stereo detune. Parallel insert routing is not yet decided.
 
-The master output has a dedicated mastering suite. Processor selection, order and metering details remain open.
+The master output retains the dedicated mastering suite goal. Its processor selection, order, metering, use of CLAP effects and delivery phase remain open.
 
 ## AI and structured commands
 

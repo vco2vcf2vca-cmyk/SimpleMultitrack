@@ -8,7 +8,7 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 | --- | --- |
 | D-001 | Public, original, GPL-licensed project; documentation and GUI before implementation. |
 | D-002 | Strict GUI conformance: no slice-specific deviations; explicit owner approval and updated reference design before changes. |
-| D-003 | 24-track self-contained studio with interchangeable audio, synth and drum sampler tracks. |
+| D-003 | 24-track self-contained studio. Superseded in part by D-015: instrument tracks use CLAP instruments. |
 | D-004 | Four freely routable hybrid oscillators, single-cycle/wavetable/sample sources and FM/PM/AM/feedback capabilities. PPG-style stepped and interpolated wavetable scanning. |
 | D-005 | Two independent selectable multimodel filters, with the twelve approved model families and serial/parallel/split/bypass routing. |
 | D-006 | Two independent amplifiers; eight freely assignable envelopes and eight freely assignable LFOs maximum. |
@@ -20,6 +20,9 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 | D-012 | MIDI 96 PPQ; linear sequencing and event-list editing, no piano roll, patterns or tracker. |
 | D-013 | Optional provider-independent AI integration, local/offline capability, structured validated commands, preview/approval, undo, and explicit permission for transmission of audio/sample data. |
 
+| D-014 | MIDI quantization is required; precise controls and defaults remain open. |
+| D-015 | Revised scope: SimpleMultitrack is a simple CLAP DAW first, hosting CLAP instruments and effects. The custom hybrid synthesizer is deferred as a separate CLAP instrument, not built in or required for the DAW. D-004–D-008 describe that future instrument. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
@@ -27,12 +30,12 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 - GPL version-only versus or-later language; existing LICENSE is GPLv3 and retained unchanged.
 - Complete oscillator parameters, waveform set, sample modes and mapping, wavetable format, operator feedback timing and aliasing/quality strategy; detailed filter models, response modes, saturation and routing controls.
 - Envelope shape/stages/curves; whether LFOs can be individually per-voice or global; rate, retrigger and modulation semantics; MIDI source list, MPE and parameter registry.
-- Drum sampler instrument design, mapping, voice limits and routing.
+- Drum sampler instrument design, mapping, voice limits, routing and whether delivered as its own CLAP plugin; delivery phase.
 - Audio recording/editing, arrangement timeline semantics, exact event-list fields and editing operations, recording modes, quantization, swing and groove. All must respect the explicit sequencing exclusions.
-- Mixer fader/pan/tap ordering, effect parameter control scope, parallel effects routing, mastering processors and metering.
+- CLAP hosting: discovery, plugin compatibility, editor policy, state and event routing, latency, failure recovery and qualification. Mixer fader/pan/tap ordering, effect parameter control scope, parallel effects routing, native effect and mastering delivery phases, mastering processors and metering.
 - AI protocol, command schema, permission granularity, provider adapters, and project interchange.
 - Formal test plan, performance budgets, accessibility, GUI artifact format and acceptance procedure.
 
 ## Supersession
 
-This baseline supersedes earlier provisional proposals where inconsistent, notably effects residing in synthesizer patches. Earlier conceptual UI examples are not canonical designs. No implementation is authorized by this document.
+This baseline supersedes earlier provisional proposals where inconsistent, notably effects residing in synthesizer patches and the original built-in synthesizer requirement. The detailed hybrid synth concept is preserved separately for future CLAP development. Earlier conceptual UI examples are not canonical designs. No implementation is authorized by this document.

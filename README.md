@@ -2,7 +2,7 @@
 
 An original, open-source, self-contained music production studio currently in the design phase.
 
-SimpleMultitrack combines a flexible four-oscillator synthesizer, drum sampling, audio recording, a traditional linear MIDI sequencer and a 24-track mixing environment. Its sequencing philosophy is inspired by the keyboard-first workflows of early computer sequencers, not by reproducing a specific application.
+SimpleMultitrack is a simple CLAP DAW combining audio recording, CLAP instrument and effect hosting, a traditional linear MIDI sequencer and a 24-track mixing environment. An original four-oscillator hybrid synthesizer is a deferred CLAP instrument project, not a prerequisite for the DAW. Its sequencing philosophy is inspired by the keyboard-first workflows of early computer sequencers, not by reproducing a specific application.
 
 Core musical operation is offline. Optional, provider-independent AI collaboration is part of the planned architecture.
 
@@ -15,6 +15,7 @@ Design only. No application implementation or approved GUI exists yet. Specifica
 - [Architecture baseline](docs/ARCHITECTURE.md)
 - [Design decisions and open questions](docs/DESIGN_DECISIONS.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Deferred synthesizer concept](docs/SYNTH_PLUGIN_CONCEPT.md)
 - [Development rules](AGENTS.md)
 
 ## License

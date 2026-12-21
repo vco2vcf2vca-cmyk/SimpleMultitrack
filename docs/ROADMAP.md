@@ -1,17 +1,20 @@
 # Roadmap
 
-This roadmap records planned work, not implementation authorization. The design-first gate in AGENTS.md applies throughout. No schedule or implementation order is implied beyond completing and approving the specifications and GUI before coding.
+This is planned work, not implementation authorization. AGENTS.md requires approved detailed specifications and original GUI designs before any coding. The ordering below reflects the revised DAW-first direction, not a committed release schedule.
 
 ## Design phase
+- Specify the 24-track audio and CLAP instrument workflow, linear MIDI event list with 96 PPQ and quantization, mixer, project format, and CLAP host.
+- Specify original GUI designs and acceptance criteria; obtain explicit maintainer approval.
 
-- Complete subsystem specifications, parameter registries and original GUI designs.
-- Obtain explicit maintainer approval and define acceptance tests.
+## Initial DAW focus (after design approval)
+- Audio/MIDI engine, transport, recording and linear sequencing.
+- CLAP instrument and effect hosting: discovery, event/audio routing, editor integration, parameter automation, state persistence, latency handling, real-time safety, failure recovery and cross-platform qualification.
+- Mixer with four inserts per channel and auxiliary, four sends/returns, master output, project storage and automation.
 
-## Implementation topics (after design approval)
+## Subsequent studio enhancements
+- Dedicated mastering suite, built-in effects and drum sampler: delivery phase and packaging to be specified; these are retained goals, not prerequisites for basic CLAP hosting.
+- Optional provider-independent AI integration and structured project editing.
+- Further studio qualification and workflow improvements.
 
-- Studio engine, audio/MIDI recording and sequencing, synthesizer and drum sampler.
-- Mixer, built-in effects, auxiliary buses and mastering suite.
-- Project storage, automation, optional AI integration and cross-platform qualification.
-- **CLAP effect-plugin hosting:** plan support for third-party CLAP audio effects in the studio mixer, alongside built-in effects. Detailed design must address plugin discovery, compatible channel/auxiliary slot integration, parameter automation, state persistence, latency handling, real-time safety, failure recovery, and cross-platform availability. Exact hosting scope, plugin GUI policy and implementation sequencing are open. CLAP instrument hosting is not committed by this item.
-
-No plugin hosting code is authorized yet.
+## Deferred instrument project
+- Develop the original hybrid synthesizer as a separate CLAP instrument after the basic DAW is established. Preserve its design in [SYNTH_PLUGIN_CONCEPT.md](SYNTH_PLUGIN_CONCEPT.md). It is not a dependency of SimpleMultitrack. Repository/packaging details and implementation authorization remain open.
