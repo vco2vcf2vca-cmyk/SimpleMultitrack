@@ -25,6 +25,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-016 | Modern scalable vector graphics where practical, LED-style segmented mixer meters, consistent visual language and high-DPI scaling. Exact layout, palette and meter behavior remain open. |
 
+| D-017 | Each track mixer channel includes pan, mute, solo, record and four-band EQ, in addition to existing fader, meter, insert and send requirements. Exact record behavior, EQ topology and layout remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.

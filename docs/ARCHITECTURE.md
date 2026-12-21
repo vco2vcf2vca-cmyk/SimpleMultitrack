@@ -20,6 +20,8 @@ The originally proposed hybrid synthesizer is a deferred, separately specified C
 
 24 track channels, four stereo auxiliary return buses, one stereo master bus (29 mixer channels total). Each track channel has four freely selectable insert slots and independent sends to all four auxiliaries (96 sends). Each auxiliary has four freely selectable effect slots, independently adjustable return level/pan, mute/solo and metering; sends selectable pre/post fader.
 
+Each of the 24 track mixer channels includes a level fader, pan control, mute, solo, record button (proposed interpretation: record arm), and a dedicated four-band equalizer in addition to its four insert slots. EQ band types, controls, display, placement in the signal chain and applicability to auxiliary/master channels require detailed specification.
+
 There are 96 channel inserts and 16 auxiliary inserts, 112 general-purpose slots total. Any compatible effect in any slot; duplicate types, reorderable serial chain, individual bypass and wet/dry, effect parameter modulation/automation as specified, appropriate tempo synchronization, tail preservation and inactive-slot efficiency. CLAP effects are the initial hosting priority. The previously proposed native effect library remains a later development candidate, not a prerequisite for the initial DAW: stereo/ping-pong/tape-style delay; hall/room/plate/ambience/gated reverb; chorus/ensemble/flanger/phaser; tremolo/autopan/rotary; overdrive/saturation/waveshaping/bitcrusher; compression/limiting; parametric EQ; pitch shifting/stereo detune. Parallel insert routing is not yet decided.
 
 The master output retains the dedicated mastering suite goal. Its processor selection, order, metering, use of CLAP effects and delivery phase remain open.
