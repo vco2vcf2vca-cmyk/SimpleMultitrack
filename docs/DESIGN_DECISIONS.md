@@ -23,6 +23,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 | D-014 | MIDI quantization is required; precise controls and defaults remain open. |
 | D-015 | Revised scope: SimpleMultitrack is a simple CLAP DAW first, hosting CLAP instruments and effects. The custom hybrid synthesizer is deferred as a separate CLAP instrument, not built in or required for the DAW. D-004–D-008 describe that future instrument. |
 
+| D-016 | Modern scalable vector graphics where practical, LED-style segmented mixer meters, consistent visual language and high-DPI scaling. Exact layout, palette and meter behavior remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.

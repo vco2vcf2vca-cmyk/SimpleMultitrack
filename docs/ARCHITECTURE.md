@@ -24,6 +24,10 @@ There are 96 channel inserts and 16 auxiliary inserts, 112 general-purpose slots
 
 The master output retains the dedicated mastering suite goal. Its processor selection, order, metering, use of CLAP effects and delivery phase remain open.
 
+## GUI visual direction
+
+Use modern, scalable, resolution-independent vector graphics where practical, not a photorealistic vintage bitmap skin. Each mixer channel has an LED-style segmented level meter, with stereo channels displaying paired meters. Apply consistent metering graphics to track channels, auxiliary returns and master. Favor clean typography, restrained color, legible controls and high-DPI scaling. Proposed meter details include green/amber/red bands, dB scale, peak hold and clip reset; measurement modes, ballistics, exact palette, geometry and final artwork remain subject to formal GUI approval. Conceptual mockups are not frozen designs.
+
 ## AI and structured commands
 
 Optional provider-independent collaboration with local or remote AI, with no mandatory provider, subscription or network dependency for core functionality. A documented studio command interface supports structured project descriptions, patch/event/arrangement/mixer/automation edits and project analysis. Validate commands, preview and require user approval, support undo, and do not transmit recordings or samples without explicit permission. AI cannot modify application code or GUI during normal musical operation. The same interface can serve scripting, controllers and batch editing. Actual provider connectivity is subject to implementation-time capabilities.
