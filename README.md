@@ -14,6 +14,7 @@ Design only. No application implementation or approved GUI exists yet. Specifica
 
 - [Architecture baseline](docs/ARCHITECTURE.md)
 - [Design decisions and open questions](docs/DESIGN_DECISIONS.md)
+- [Roadmap](docs/ROADMAP.md)
 - [Development rules](AGENTS.md)
 
 ## License
