@@ -6,6 +6,8 @@ SimpleMultitrack is a simple CLAP DAW combining audio recording, CLAP instrument
 
 Core musical operation is offline. Optional, provider-independent AI collaboration is part of the planned architecture.
 
+Target desktop platforms: Windows, Linux and macOS.
+
 ## Project status
 
 Design only. No application implementation or approved GUI exists yet. Specifications and original GUI designs must be formally approved before implementation begins.

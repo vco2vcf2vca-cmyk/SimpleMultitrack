@@ -35,6 +35,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 | D-021 | Global tempo and time signature maps edited in floating event lists, including immediate/gradual tempo transitions and changing meters. Exact timing/anchoring semantics remain open. |
 | D-022 | User-editable named, color-coded song structure map; floating counter reflects the active section with background color and optional name. Sections are navigable/selectable markers, not patterns. |
 
+| D-023 | macOS joins Windows and Linux as a first-class target from inception. Exact OS and CPU architecture support, backend selection and packaging remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.

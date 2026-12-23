@@ -8,7 +8,7 @@ This is planned work, not implementation authorization. AGENTS.md requires appro
 
 ## Initial DAW focus (after design approval)
 - Audio/MIDI engine, transport, recording and linear sequencing.
-- CLAP instrument and effect hosting: discovery, event/audio routing, editor integration, parameter automation, state persistence, latency handling, real-time safety, failure recovery and cross-platform qualification.
+- CLAP instrument and effect hosting: discovery, event/audio routing, editor integration, parameter automation, state persistence, latency handling, real-time safety, failure recovery and cross-platform qualification on Windows, Linux and macOS.
 - Mixer with four inserts per channel and auxiliary, four sends/returns, master output, project storage and automation.
 
 ## Subsequent studio enhancements
