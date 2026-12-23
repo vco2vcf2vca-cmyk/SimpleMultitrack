@@ -49,6 +49,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-029 | Plan external reel-to-reel synchronization: LTC/MTC chase, long-take lock, outgoing timecode and compatible deck transport control. Real hardware qualification depends on volunteer testers; no unverified compatibility claims. Exact interfaces and release phase remain open. |
 
+| D-030 | Regular MIDI sync includes bidirectional MIDI Timing Clock, Start/Stop/Continue and Song Position Pointer where appropriate. Host may lead or follow external musical clock; detailed clock loss and tempo-map semantics remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
