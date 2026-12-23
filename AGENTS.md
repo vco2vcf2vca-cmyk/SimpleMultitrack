@@ -27,7 +27,7 @@
 
 - Windows, Linux and macOS are first-class targets from the design phase. Keep platform-specific audio/MIDI, CLAP integration and windowing behind appropriate abstractions; qualify supported targets without relaxing the approved GUI contract. Exact OS and CPU support ranges remain to be specified.
 
-- Keep real-time DSP, UI and project state appropriately separated. Respect the fixed resource limits in the architecture.
+- Keep real-time DSP, UI and project state appropriately separated. Respect the specified per-channel and per-bus resource limits; project track and mixer-strip counts are expandable.
 - Core musical capabilities must operate offline. AI integration is optional and provider-independent.
 - AI musical edits must use validated structured commands, support preview/approval and undo, and never silently transmit recordings or samples.
 - Automated verification should be device-independent; do not launch audio applications or open physical audio/MIDI devices during automated tests without explicit maintainer authorization.

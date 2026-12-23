@@ -8,7 +8,7 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 | --- | --- |
 | D-001 | Public, original, GPL-licensed project; documentation and GUI before implementation. |
 | D-002 | Strict GUI conformance: no slice-specific deviations; explicit owner approval and updated reference design before changes. |
-| D-003 | 24-track self-contained studio. Superseded in part by D-015: instrument tracks use CLAP instruments. |
+| D-003 | Original 24-track self-contained studio limit; superseded by D-033. |
 | D-004 | Four freely routable hybrid oscillators, single-cycle/wavetable/sample sources and FM/PM/AM/feedback capabilities. PPG-style stepped and interpolated wavetable scanning. |
 | D-005 | Two independent selectable multimodel filters, with the twelve approved model families and serial/parallel/split/bypass routing. |
 | D-006 | Two independent amplifiers; eight freely assignable envelopes and eight freely assignable LFOs maximum. |
@@ -51,9 +51,11 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-030 | Regular MIDI sync includes bidirectional MIDI Timing Clock, Start/Stop/Continue and Song Position Pointer where appropriate. Host may lead or follow external musical clock; detailed clock loss and tempo-map semantics remain open. |
 
-| D-031 | The 24-track studio includes external MIDI tracks with selectable MIDI output ports and channels, MIDI recording/playback and event-list editing. The strip has a segmented MIDI activity/velocity meter; audio-return routing and EQ/insert/fader behavior remain open. |
+| D-031 | The studio includes external MIDI tracks with selectable MIDI output ports and channels, MIDI recording/playback and event-list editing. The strip has a segmented MIDI activity/velocity meter; audio-return routing and EQ/insert/fader behavior remain open. |
 
 | D-032 | Make MIDI versus AUDIO track type unmistakable with a persistent, explicit label on each mixer strip near its name. Preserve the common channel-strip visual construction; meter placement remains consistent. |
+
+| D-033 | Remove the 24-track ceiling. Project MIDI tracks, CLAP instances and audio mixer strips are separate expandable resources. Multiple MIDI tracks can feed one CLAP instance on selected MIDI channels, and one track may preserve several incoming channels. Plugin audio outputs route independently to mixer strips. Twenty-four visible strips may form a convenient mixer bank, pending GUI approval. |
 
 ## Open questions
 
