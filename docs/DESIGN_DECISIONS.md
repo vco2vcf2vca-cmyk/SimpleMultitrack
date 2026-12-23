@@ -45,7 +45,7 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-027 | Provide every recording option listed in the approved recording decision table: single or multiple armed tracks; count-in off or selectable bars; metronome off, playback plus recording, or recording only; MIDI replace or overdub; manual or preset-position punch; loop off or repeated passes in overwrite or overdub mode; no separate-takes requirement. Details and defaults remain open. |
 
-| D-028 | In audio loop overdub, each completed pass becomes audible on the next loop while recording continues, accumulating the audible result. Storage, monitoring and undo details remain open. |
+| D-028 | In audio loop overdub, each completed pass becomes audible on the next loop while recording continues, accumulating the audible result. The passes are mixed into one growing recording rather than kept as independent audio layers. Buffer/disk behavior, monitoring and undo remain open. |
 
 ## Open questions
 
