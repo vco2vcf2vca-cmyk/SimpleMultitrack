@@ -14,6 +14,7 @@ This is planned work, not implementation authorization. AGENTS.md requires appro
 ## Subsequent studio enhancements
 - Dedicated mastering suite, built-in effects and drum sampler: delivery phase and packaging to be specified; these are retained goals, not prerequisites for basic CLAP hosting.
 - Optional provider-independent AI integration and structured project editing.
+- External tape synchronization: LTC/MTC input and output, long-take lock, offsets/frame rates, sync status and compatible machine control. Automated tests precede real-hardware qualification by volunteer tape/synchronizer owners.
 - Further studio qualification and workflow improvements.
 
 ## Deferred instrument project

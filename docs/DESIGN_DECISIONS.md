@@ -47,6 +47,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-028 | In audio loop overdub, each completed pass becomes audible on the next loop while recording continues, accumulating the audible result. The passes are mixed into one growing recording rather than kept as independent audio layers. Buffer/disk behavior, monitoring and undo remain open. |
 
+| D-029 | Plan external reel-to-reel synchronization: LTC/MTC chase, long-take lock, outgoing timecode and compatible deck transport control. Real hardware qualification depends on volunteer testers; no unverified compatibility claims. Exact interfaces and release phase remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.

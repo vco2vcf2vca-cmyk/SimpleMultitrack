@@ -54,6 +54,16 @@ Project-level maps are edited using floating event lists, accessible through the
 
 Song structure is annotation, not reusable patterns: sections do not contain or trigger musical data. The large counter optionally displays the current section name and changes its background to the user-defined section color. Support next/previous section navigation, direct named-section location, and selecting sections as time ranges for looping, recording or editing. Project maps and section definitions persist with the project. Exact end-of-song, transition, and selection semantics remain for detailed specification.
 
+## External tape synchronization
+
+Plan bidirectional synchronization with compatible reel-to-reel setups:
+- Chase external LTC or MTC with configurable frame rate and timecode offset.
+- Maintain alignment over long recordings despite clock drift and tape speed variation; initial positioning alone does not meet this requirement.
+- Generate outgoing LTC/MTC where appropriate and provide compatible machine transport control (play, stop, locate, recording/punch where supported) through suitable hardware or a synchronizer.
+- Specify sync status, dropout and loss-of-lock handling; consider an hours:minutes:seconds:frames mode in the floating counter during GUI design.
+
+This is a roadmap requirement, not validated hardware compatibility. Automated tests cover timecode processing, but supported hardware configurations require real tape and synchronizer testing by volunteers. Exact interfaces, hardware matrix and release phase remain open.
+
 ## GUI visual direction
 
 Use modern, scalable, resolution-independent vector graphics where practical, not a photorealistic vintage bitmap skin. Each mixer channel has an LED-style segmented level meter, with stereo channels displaying paired meters. Apply consistent metering graphics to track channels, auxiliary returns and master. Favor clean typography, restrained color, legible controls and high-DPI scaling. Proposed meter details include green/amber/red bands, dB scale, peak hold and clip reset; measurement modes, ballistics, exact palette, geometry and final artwork remain subject to formal GUI approval. Conceptual mockups are not frozen designs.
