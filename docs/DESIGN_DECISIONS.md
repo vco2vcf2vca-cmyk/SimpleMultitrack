@@ -51,6 +51,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-030 | Regular MIDI sync includes bidirectional MIDI Timing Clock, Start/Stop/Continue and Song Position Pointer where appropriate. Host may lead or follow external musical clock; detailed clock loss and tempo-map semantics remain open. |
 
+| D-031 | The 24-track studio includes external MIDI tracks with selectable MIDI output ports and channels, MIDI recording/playback and event-list editing. Audio-return and mixer-strip treatment remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
