@@ -34,6 +34,18 @@ The master output retains the dedicated mastering suite goal. Its processor sele
 
 The mixer is the sole permanent studio interface. There is no separate sequencer/arrangement window or mandatory graphical timeline. Musical data may be stored internally as timestamped events at 96 PPQ for MIDI; the UI does not require an arrangement grid. Global transport and channel record-arm controls handle recording; channel controls open instrument and effect editors, recorded MIDI event lists, audio editing and expanded EQ editing in floating windows. Closing editors returns to the mixer. Quantization and related edits are accessible through channel-specific commands. The floating editor policy applies to the studio's own editors; CLAP editor integration details must be specified. Exact layouts, audio editing semantics, recording modes and shortcuts remain open. This supersedes earlier proposed permanent sequencer/arrangement views.
 
+## Recording options
+
+The recording workflow provides user-selectable choices for each of these operations:
+- Track arming: one track at a time or multiple tracks together.
+- Count-in: off or a selectable number of bars.
+- Metronome: off, during playback and recording, or during recording only.
+- MIDI recording: replace existing events or overdub them.
+- Punch-in/out: manually controlled or using preset start and end positions.
+- Loop recording: off, overwrite on each pass, or retain separate takes.
+
+These options must be accessible through the mixer-centric transport and channel workflow without requiring an arrangement window. Defaults, how one-track arming is selected, audio recording behavior, take selection, and the exact meaning of manual punch and loop boundaries require a detailed recording specification and GUI approval.
+
 ## Transport display and project maps
 
 A floating, resizable transport-position window shows either bar/beat/tick (96 PPQ) or elapsed hours/minutes/seconds/milliseconds, user-selectable. It follows global transport, supports optional always-on-top and remembers placement, size and mode. Users may enter a position directly for navigation; exact interaction and dimensions remain for GUI approval.

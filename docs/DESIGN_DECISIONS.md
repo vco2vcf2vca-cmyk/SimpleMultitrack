@@ -43,6 +43,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-026 | Windows requires ASIO as a first-class audio backend for recording and playback. Additional Windows backends and implementation details remain open. |
 
+| D-027 | Provide every recording option listed in the approved recording decision table: single or multiple armed tracks; count-in off or selectable bars; metronome off, playback plus recording, or recording only; MIDI replace or overdub; manual or preset-position punch; loop off, overwrite each pass, or separate takes. Details and defaults remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
