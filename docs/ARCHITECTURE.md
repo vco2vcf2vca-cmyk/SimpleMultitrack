@@ -4,7 +4,7 @@ Status: owner-approved architectural direction; detailed specifications and GUI 
 
 ## Studio
 
-- An original self-contained music production environment, intended for Free Pascal/Lazarus with Windows, Linux and macOS as first-class targets. macOS must support native Apple Silicon (ARM64), without requiring Rosetta. Intel Mac support remains undecided. The shared Pascal core and scalable GUI must be designed for all three; platform-specific audio/MIDI backends, CLAP loading/editor integration, distribution and architecture support require detailed specification.
+- An original self-contained music production environment, intended for Free Pascal/Lazarus with Windows, Linux and macOS as first-class targets. macOS must support native Apple Silicon (ARM64), without requiring Rosetta. Intel (x86-64) macOS is outside the supported target scope; no Intel Mac build or qualification is required. The shared Pascal core and scalable GUI must be designed for all three; platform-specific audio/MIDI backends, CLAP loading/editor integration, distribution and architecture support require detailed specification.
 - 24 tracks, individually assigned as an audio track (including recording) or a MIDI-driven CLAP instrument track. Synthesizers and drum samplers can be hosted CLAP instruments. A dedicated drum sampler remains planned, with its implementation and delivery phase open.
 - Linear recording and sequencing, 96 ticks per quarter note for MIDI, event-list editing and MIDI quantization. No piano roll, patterns or tracker.
 - Audio recording/editing and scheduling should retain sample accuracy. External MIDI clock uses 24 clocks per quarter note; four internal ticks per clock.

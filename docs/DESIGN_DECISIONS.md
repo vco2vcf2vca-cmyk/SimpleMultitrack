@@ -37,7 +37,9 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-023 | macOS joins Windows and Linux as a first-class target from inception. Exact OS and CPU architecture support, backend selection and packaging remain open. |
 
-| D-024 | Native Apple Silicon (ARM64) macOS support is required; Intel Mac support remains open. |
+| D-024 | Native Apple Silicon (ARM64) macOS support is required; Intel Mac support is outside the supported target scope (see D-025). |
+
+| D-025 | macOS support targets Apple Silicon only; Intel Mac support is not planned. This does not change CPU architecture support decisions for Windows or Linux. |
 
 ## Open questions
 
