@@ -14,6 +14,7 @@ Design only. No application implementation or approved GUI exists yet. Specifica
 
 ## Architecture and governance
 
+- [Manifesto](docs/MANIFESTO.md)
 - [Architecture baseline](docs/ARCHITECTURE.md)
 - [Design decisions and open questions](docs/DESIGN_DECISIONS.md)
 - [Roadmap](docs/ROADMAP.md)
