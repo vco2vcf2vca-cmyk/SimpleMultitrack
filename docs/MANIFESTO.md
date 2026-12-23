@@ -1,11 +1,11 @@
 # SimpleMultitrack manifesto
 
-SimpleMultitrack is being designed on a humble HP 8460p. That matters. A computer does not need to be from the last 18 months to be a worthwhile place to make music.
+I'm planning SimpleMultitrack on a humble HP 8460p. Plenty of musicians use computers that are years old. They should still be able to record, sequence and mix without buying a new machine just to run the DAW.
 
-Our goal is a capable, pleasant, self-contained DAW that works across a wide variety of systems. The mixer, recording, MIDI sequencing, editing and project management should remain responsive on modest hardware. The interface should look modern and scale cleanly without requiring expensive graphics hardware.
+The aim is a straightforward, self-contained CLAP DAW that works on a wide range of systems. Its mixer and editors should feel responsive on modest hardware, and its graphics should scale cleanly without asking much of the GPU.
 
-We will pursue that goal through deliberate engineering: avoid work when tracks and effects are idle, keep the audio engine separate from GUI drawing, measure CPU and memory use, and test ordinary recording and mixing workflows on modest machines alongside current ones. Performance regressions deserve attention, not dismissal because a faster computer exists.
+We'll measure CPU and memory use, avoid processing idle tracks and effects, and test ordinary projects on older machines as well as newer ones. If a change makes those workflows slower, we'll investigate it.
 
-CLAP plugins and large projects can demand more resources than the DAW itself. We cannot guarantee every plugin or project will run on every older machine. We can keep the core efficient, make resource use understandable, and publish honest test results and supported configurations.
+Plugins and large projects have their own demands. We can't promise that every combination will run on an HP 8460p, but we can publish what we've tested and keep the DAW itself lean.
 
-The project is public from the start. Its design and implementation should remain original, reviewable and respectful of users' existing equipment. A comfortable studio should be accessible to people making music with the computers they already have.
+This is a public, GPL-licensed project. We'll build an original interface and document the choices we make along the way. People should be able to make music with the equipment they already own.
