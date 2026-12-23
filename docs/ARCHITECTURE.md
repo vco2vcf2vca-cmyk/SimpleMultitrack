@@ -42,9 +42,9 @@ The recording workflow provides user-selectable choices for each of these operat
 - Metronome: off, during playback and recording, or during recording only.
 - MIDI recording: replace existing events or overdub them.
 - Punch-in/out: manually controlled or using preset start and end positions.
-- Loop recording: off, overwrite on each pass, or retain separate takes.
+- Loop recording: off, or repeated passes with either overwrite or overdub. Separate take retention and take-selection UI are not required.
 
-These options must be accessible through the mixer-centric transport and channel workflow without requiring an arrangement window. Defaults, how one-track arming is selected, audio recording behavior, take selection, and the exact meaning of manual punch and loop boundaries require a detailed recording specification and GUI approval.
+These options must be accessible through the mixer-centric transport and channel workflow without requiring an arrangement window. Defaults, how one-track arming is selected, the exact audio overdub behavior and the meaning of manual punch and loop boundaries require a detailed recording specification and GUI approval.
 
 ## Transport display and project maps
 
