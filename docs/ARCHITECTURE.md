@@ -10,6 +10,10 @@ Status: owner-approved architectural direction; detailed specifications and GUI 
 - Audio recording/editing and scheduling should retain sample accuracy. External MIDI clock uses 24 clocks per quarter note; four internal ticks per clock.
 - Keyboard-first workflow inspired by older DOS/Amiga sequencers; original visual design.
 
+## Audio backends
+
+Windows requires native ASIO driver support as a first-class audio backend, covering device selection, sample rate and buffer size negotiation, input/output channel assignment, recording, playback and clear recovery from driver errors. ASIO must be included in the initial Windows design and qualification. Other Windows backends may be considered separately. Exact driver integration and distribution terms require specification before implementation.
+
 ## CLAP host and instruments
 
 CLAP instrument and effect hosting is central to the DAW, not a late optional extension. The host must support third-party CLAP instruments on instrument tracks and CLAP effects in the mixer. Plugin discovery, audio/note event routing, parameter automation, state persistence, latency handling, editor integration, compatibility and failure handling require detailed specifications. No additional plugin standard is committed.

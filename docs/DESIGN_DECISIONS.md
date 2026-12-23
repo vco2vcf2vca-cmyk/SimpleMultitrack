@@ -41,10 +41,12 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-025 | macOS support targets Apple Silicon only; Intel Mac support is not planned. This does not change CPU architecture support decisions for Windows or Linux. |
 
+| D-026 | Windows requires ASIO as a first-class audio backend for recording and playback. Additional Windows backends and implementation details remain open. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
-- Detailed Free Pascal/Lazarus cross-platform architecture, portability, plugin or standalone boundaries, device backends and project/file format.
+- Detailed Free Pascal/Lazarus cross-platform architecture, portability, plugin or standalone boundaries, remaining device backend choices, ASIO driver integration and project/file format.
 - GPL version-only versus or-later language; existing LICENSE is GPLv3 and retained unchanged.
 - Complete oscillator parameters, waveform set, sample modes and mapping, wavetable format, operator feedback timing and aliasing/quality strategy; detailed filter models, response modes, saturation and routing controls.
 - Envelope shape/stages/curves; whether LFOs can be individually per-voice or global; rate, retrigger and modulation semantics; MIDI source list, MPE and parameter registry.

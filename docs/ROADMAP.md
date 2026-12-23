@@ -7,7 +7,7 @@ This is planned work, not implementation authorization. AGENTS.md requires appro
 - Specify original GUI designs and acceptance criteria; obtain explicit maintainer approval.
 
 ## Initial DAW focus (after design approval)
-- Audio/MIDI engine, transport, recording and linear sequencing.
+- Audio/MIDI engine, transport, recording and linear sequencing. Windows ASIO support is an initial backend requirement, including input/output routing and device qualification.
 - CLAP instrument and effect hosting: discovery, event/audio routing, editor integration, parameter automation, state persistence, latency handling, real-time safety, failure recovery and cross-platform qualification on Windows, Linux and macOS.
 - Mixer with four inserts per channel and auxiliary, four sends/returns, master output, project storage and automation.
 
