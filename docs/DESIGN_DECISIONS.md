@@ -53,6 +53,8 @@ Baseline established in the initial design discussion (2026-12-21). A decision m
 
 | D-031 | The 24-track studio includes external MIDI tracks with selectable MIDI output ports and channels, MIDI recording/playback and event-list editing. The strip has a segmented MIDI activity/velocity meter; audio-return routing and EQ/insert/fader behavior remain open. |
 
+| D-032 | Make MIDI versus AUDIO track type unmistakable with a persistent, explicit label on each mixer strip near its name. Preserve the common channel-strip visual construction; meter placement remains consistent. |
+
 ## Open questions
 
 - Exact product/visual identity, screen layouts, sizing, control behavior and formal GUI approval.
